@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "6a52d55adfb503a354170929"
+  },
+  "identificacion": "P001",
+  "raza": "Landrace",
+  "sexo": "Macho",
+  "fecha_nacimiento": "2025-02-10",
+  "etapa_productiva": "Engorde",
+  "salud": "Saludable",
+  "peso": 85
+},
+{
+  "_id": {
+    "$oid": "6a52d55adfb503a35417092a"
+  },
+  "identificacion": "P002",
+  "raza": "Yorkshire",
+  "sexo": "Hembra",
+  "fecha_nacimiento": "2025-01-15",
+  "etapa_productiva": "Reproducción",
+  "salud": "Gestante",
+  "peso": 110
+},
+{
+  "_id": {
+    "$oid": "6a52d55adfb503a35417092b"
+  },
+  "identificacion": "P003",
+  "raza": "Duroc",
+  "sexo": "Macho",
+  "fecha_nacimiento": "2025-03-20",
+  "etapa_productiva": "Crecimiento",
+  "salud": "Saludable",
+  "peso": 60
+}]

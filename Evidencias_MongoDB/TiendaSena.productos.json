@@ -1,0 +1,99 @@
+[{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332033"
+  },
+  "nombre": "Laptop",
+  "precio": 2500000,
+  "stock": 10,
+  "categoria": "Tecnología"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332034"
+  },
+  "nombre": "Mouse",
+  "precio": 60000,
+  "stock": 35,
+  "categoria": "Tecnología"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332035"
+  },
+  "nombre": "Teclado",
+  "precio": 120000,
+  "stock": 18,
+  "categoria": "Tecnología"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332036"
+  },
+  "nombre": "Monitor",
+  "precio": 850000,
+  "stock": 7,
+  "categoria": "Tecnología"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332037"
+  },
+  "nombre": "Cuaderno",
+  "precio": 8000,
+  "stock": 90,
+  "categoria": "Papelería"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332038"
+  },
+  "nombre": "Regla",
+  "precio": 5000,
+  "stock": 60,
+  "categoria": "Papelería"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a3332039"
+  },
+  "nombre": "Lapicero",
+  "precio": 2500,
+  "stock": 150,
+  "categoria": "Papelería"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a333203a"
+  },
+  "nombre": "Calculadora",
+  "precio": 75000,
+  "stock": 22,
+  "categoria": "Papelería"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a333203b"
+  },
+  "nombre": "Impresora",
+  "precio": 650000,
+  "stock": 9,
+  "categoria": "Tecnología"
+},
+{
+  "_id": {
+    "$oid": "6a48306343abfd31a333203c"
+  },
+  "nombre": "USB 32GB",
+  "precio": 45000,
+  "stock": 40,
+  "categoria": "Tecnología"
+},
+{
+  "_id": {
+    "$oid": "6a5139e931e43d6be22aef97"
+  },
+  "nombre": "Mouse",
+  "precio": 50000,
+  "stock": 35,
+  "categoria": "Tecnología"
+}]
